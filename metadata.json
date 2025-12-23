@@ -1,0 +1,5 @@
+
+{
+  "name": "CodeGuard AI",
+  "description": "A comprehensive AI-powered code analysis tool that scans public GitHub repositories for security vulnerabilities, performance bottlenecks, and maintainability issues using Gemini 3."
+}
